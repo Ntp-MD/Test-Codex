@@ -1,0 +1,65 @@
+:root {
+  /* Main Colors (backgrounds, surfaces) */
+  --main-color-1: #2c1a0e;
+  --main-color-2: #3d2b1f;
+  --main-color-3: #5c4033;
+  --main-color-4: #8b7355;
+  --main-color-5: #a89279;
+  --main-color-6: #c4b098;
+  --main-color-7: #e8ded3;
+  --main-color-8: #fffaf5;
+
+  /* Font Colors (text) */
+  --font-color-1: #2c1a0e;
+  --font-color-2: #5c4033;
+  --font-color-3: #8b7355;
+  --font-color-4: #a89279;
+  --font-color-5: #c4b098;
+  --font-color-6: #e8ded3;
+  --font-color-light: #fffaf5;
+
+  /* Accent Colors (buttons, links, highlights) */
+  --accent-primary: #8b5e3c;
+  --accent-secondary: #c28d5b;
+  --accent-soft: #f5e6d3;
+
+  /* Typography */
+  --font-family: "Inter", sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-xs: clamp(12px, 1vw, 14px);
+  --font-sm: clamp(14px, 1.5vw, 16px);
+  --font-md: clamp(16px, 2vw, 18px);
+  --font-lg: clamp(18px, 2.5vw, 20px);
+  --font-xl: clamp(20px, 3vw, 24px);
+  --font-2xl: clamp(28px, 4vw, 36px);
+  --font-3xl: clamp(36px, 5vw, 48px);
+  --font-4xl: clamp(48px, 6vw, 64px);
+  --font-hero: clamp(56px, 8vw, 96px);
+
+  /* Spacing Scale */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+  --spacing-2xl: 64px;
+  --spacing-scale: clamp(48px, 6vw, 120px);
+
+  /* Border Radius */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-circle: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(44, 26, 14, 0.06);
+  --shadow-md: 0 4px 12px rgba(44, 26, 14, 0.08);
+  --shadow-lg: 0 12px 28px rgba(44, 26, 14, 0.1);
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
